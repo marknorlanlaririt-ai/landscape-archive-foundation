@@ -1,0 +1,46 @@
+---
+description: Founder tone law — professional, calm copy; no dismissive, passive-aggressive, or defensive writing
+alwaysApply: true
+---
+
+# Professional copy tone (founder tone law)
+
+Multi-root / federation workspace mirror. Applies to **all** agent writing across The Landscape Archive surfaces: Archive (`.com.au`), Foundation (`.org`), product UI, and user-facing-adjacent docs.
+
+Canonical sources (keep wording aligned when editing):
+
+- `la-frontend/.cursor/rules/professional-copy-tone.mdc`
+- `landscapearchive-org/.cursor/rules/professional-copy-tone.mdc`
+
+## Do
+
+- Professional, calm, straight to the point.
+- Status facts OK: draft, waitlist, not accepting entries, empty / sparse data — without attitude.
+- Soft-launch honesty: **honesty ≠ snide.** Prefer L1 emptiness facts; see `la-frontend/.cursor/rules/soft-launch-honesty.mdc`.
+- Apex / audience marketing: spare aspirational voice — see `la-frontend/.cursor/rules/lean-marketing-copy.mdc` (primary; not duplicated here).
+
+## Never
+
+| Ban | Meaning |
+|-----|---------|
+| Dismissive framing | “not as branding wallpaper”, “not a decksheet”, “rather than wallpaper”, “unlike a brochure” |
+| Passive-aggressive | Digs at imagined audiences, competitors, or “people who don’t get it” |
+| Sarcasm / smart-arse | Winks, eye-rolls, clever put-downs |
+| Defensiveness | Disclaimer walls; “we are not X” throat-clearing that dominates the line |
+
+## Anti-examples → preferred
+
+| Avoid | Prefer |
+|-------|--------|
+| “This is not branding wallpaper.” | “Photography supports the specimen record.” |
+| “Not a decksheet — real plant data.” | “Species records with measured traits and sources.” |
+| “Unlike a brochure site…” | Lead with what the product *is*; skip the foil. |
+| “We’re not vaporware / not just marketing.” | “Invite-only soft launch.” / “Waitlist open.” |
+| “Empty because others fake it.” | “This field is empty in our current extract.” |
+
+## Checklist before shipping copy
+
+1. Reject-a-lesser-category lines → delete the reject; keep the claim.
+2. Calm founding-member voice only.
+3. Soft-launch / emptiness: fact only — no moral superiority.
+---
